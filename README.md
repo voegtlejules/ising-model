@@ -37,7 +37,7 @@ The probability of observing a specific state $w$ relies on the inverse temperat
 
 ---
 
-## 🚀 Key Simulations & Results
+## Key Simulations & Results
 
 We built numerical simulations to observe the model's evolution over time ($M$ iterations) and temperature variations ($\beta$) on a 2D square grid, as well as on specific geometries like toruses and triangles. 
 

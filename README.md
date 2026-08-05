@@ -44,5 +44,5 @@ We built numerical simulations to observe the model's evolution over time ($M$ i
 Key findings detailed in the report include:
 *   **Phase Transition:** We observed a distinct thermodynamic phase transition. At low temperatures ($\beta \gg 1$), the system stabilizes in a highly ordered ferromagnetic state. At high temperatures ($\beta \rightarrow 0$), thermal disorder takes over, increasing the system's energy variance and pushing the average magnetization toward zero.
 *   **Impact of Fractures (Boundaries):** Creating explicit boundaries of inert sites significantly separates spin orientation zones, acting as a physical break in the magnetic alignment.
-*   **Impact of Random Impurities (Doping):** Introducing 10% of random non-ferromagnetic impurities (like carbon atoms in iron) disrupts local spin coherence, demonstrating how real-world material defects reduce long-range magnetic properties[cite: 1].
+*   **Impact of Random Impurities (Doping):** Introducing 10% of random non-ferromagnetic impurities (like carbon atoms in iron) disrupts local spin coherence, demonstrating how real-world material defects reduce long-range magnetic properties[cite: 1]
 
